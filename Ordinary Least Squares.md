@@ -4,9 +4,4 @@ yi = β1+β2xi + ei where i=1,2,…N
 
 Assumptions of a regression model
 
-$$
-\operatorname{var}(f)=
-\sigma^2
-\left[1+\frac{1}{N}+\frac{(x_0-\bar{x})^2}{\sum_i (x_i-\bar{x})^2}
-\right]
-$$
+var⁡(f)=σ2[1+1N+(x0−xˉ)2∑i(xi−xˉ)2]
